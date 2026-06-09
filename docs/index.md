@@ -12,6 +12,9 @@ hero:
     - theme: alt
       text: Explorar Silver Bullet
       link: /silverbullet/
+    - theme: alt
+      text: Explorar Dashboard (XBOARD)
+      link: /dashboard/
 
 features:
   - icon: 🎨
@@ -20,6 +23,9 @@ features:
   - icon: 🚀
     title: Silver Bullet (Elevate)
     details: Blueprint de catálogo de design system construído em Next.js 15, Tailwind CSS 4 e Framer Motion para replicação assistida por IA.
+  - icon: 📊
+    title: Dashboard (XBOARD)
+    details: Design System com tokens oklch, 20 componentes shadcn/ui + Framer Motion, e catálogo visual de 1.669 linhas para aprovação de stakeholders (Next.js 15 + Tailwind CSS 4).
   - icon: 📁
     title: Swipe-File Estruturado
     details: Padrões de código, tokens, estilos CSS e estruturas de componentes reutilizáveis organizados individualmente por projeto.
@@ -39,4 +45,10 @@ O repositório é organizado de forma modular, permitindo que você navegue dire
 ├── silverbullet/          # Arquivos originais do Silver Bullet (Next.js + Tailwind 4)
 │   ├── src/               # Código fonte e componentes
 │   └── tailwind.config.ts # Configurações adicionais de tipografia e layout
+│
+├── dashboard/             # Design system do XBOARD (Next.js 15 + Tailwind CSS 4)
+│   ├── components/        # 20 componentes UI (shadcn/ui + Framer Motion)
+│   ├── catalog/           # Página de catálogo visual completa (1.669 linhas)
+│   ├── styles/            # Tokens oklch globais (light + dark)
+│   └── components.json    # Configuração shadcn
 ```

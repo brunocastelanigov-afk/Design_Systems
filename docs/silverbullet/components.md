@@ -37,3 +37,14 @@ O código-fonte segue o padrão abaixo:
 *   **`timeline-item.tsx`**: Itens sequenciais para listas ordenadas cronologicamente ou passos de processo.
 *   **`toast.tsx`**: Balão de feedback flutuante temporário com animação física de entrada e saída.
 *   **`loading.tsx` & `skeleton.tsx`**: Componentes de carregamento visual e placeholders de conteúdo (skeletons) com pulsação suave.
+
+---
+
+## 👁️ Preview Interativo (Live Catalog)
+
+Abaixo está o catálogo/showcase do Silver Bullet rodando diretamente do servidor de desenvolvimento React (Next.js) embutido no site.
+*O servidor do Silver Bullet precisa estar rodando na porta 3001.*
+
+<div style="margin-top: 2rem; border-radius: 8px; overflow: hidden; border: 1px solid var(--vp-c-border);">
+  <iframe src="http://localhost:3001" width="100%" height="800px" frameborder="0"></iframe>
+</div>

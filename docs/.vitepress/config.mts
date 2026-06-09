@@ -14,7 +14,8 @@ export default defineConfig({
     nav: [
       { text: 'Início', link: '/' },
       { text: 'SaaS Agent', link: '/saas-agent/' },
-      { text: 'Silver Bullet', link: '/silverbullet/' }
+      { text: 'Silver Bullet', link: '/silverbullet/' },
+      { text: 'Dashboard (XBOARD)', link: '/dashboard/' }
     ],
     sidebar: {
       '/saas-agent/': [
@@ -33,6 +34,16 @@ export default defineConfig({
             { text: 'Introdução & Design', link: '/silverbullet/' },
             { text: 'Customização de Tokens', link: '/silverbullet/customization' },
             { text: 'Componentes & Showcase', link: '/silverbullet/components' }
+          ]
+        }
+      ],
+      '/dashboard/': [
+        {
+          text: 'Dashboard (XBOARD) DS',
+          items: [
+            { text: 'Introdução & Tokens', link: '/dashboard/' },
+            { text: 'Componentes UI', link: '/dashboard/components' },
+            { text: 'Catálogo Visual', link: '/dashboard/catalog' }
           ]
         }
       ]
