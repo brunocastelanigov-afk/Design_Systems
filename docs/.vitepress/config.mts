@@ -15,7 +15,8 @@ export default defineConfig({
       { text: 'Início', link: '/' },
       { text: 'SaaS Agent', link: '/saas-agent/' },
       { text: 'Silver Bullet', link: '/silverbullet/' },
-      { text: 'Dashboard (XBOARD)', link: '/dashboard/' }
+      { text: 'Dashboard (XBOARD)', link: '/dashboard/' },
+      { text: 'Personal Sales Page', link: '/personal-sales-page/' }
     ],
     sidebar: {
       '/saas-agent/': [
@@ -44,6 +45,16 @@ export default defineConfig({
             { text: 'Introdução & Tokens', link: '/dashboard/' },
             { text: 'Componentes UI', link: '/dashboard/components' },
             { text: 'Catálogo Visual', link: '/dashboard/catalog' }
+          ]
+        }
+      ],
+      '/personal-sales-page/': [
+        {
+          text: 'Personal Sales Page DS',
+          items: [
+            { text: 'Introdução & Tokens', link: '/personal-sales-page/' },
+            { text: 'Componentes UI', link: '/personal-sales-page/components' },
+            { text: 'Catálogo Visual', link: '/personal-sales-page/catalog' }
           ]
         }
       ]

@@ -15,6 +15,9 @@ hero:
     - theme: alt
       text: Explorar Dashboard (XBOARD)
       link: /dashboard/
+    - theme: alt
+      text: Explorar Personal Sales Page
+      link: /personal-sales-page/
 
 features:
   - icon: 🎨
@@ -26,6 +29,9 @@ features:
   - icon: 📊
     title: Dashboard (XBOARD)
     details: Design System com tokens oklch, 20 componentes shadcn/ui + Framer Motion, e catálogo visual de 1.669 linhas para aprovação de stakeholders (Next.js 15 + Tailwind CSS 4).
+  - icon: 📈
+    title: Personal Sales Page
+    details: Design System com tokens oklch, 15 componentes shadcn/ui + Framer Motion, e página de catálogo visual completa para conversão pessoal (Vite + React 19 + Tailwind CSS 4).
   - icon: 📁
     title: Swipe-File Estruturado
     details: Padrões de código, tokens, estilos CSS e estruturas de componentes reutilizáveis organizados individualmente por projeto.
@@ -38,6 +44,7 @@ Acesse os catálogos visuais em ambiente de produção:
 - **SaaS Agent (Papo AI):** [https://papo-ai.vercel.app/internal/design-system](https://papo-ai.vercel.app/internal/design-system)
 - **Silver Bullet (Elevate):** [https://app.fundaris.space/de/design-system](https://app.fundaris.space/de/design-system)
 - **Dashboard (XBOARD):** [https://xdashboard.pages.dev/catalog](https://xdashboard.pages.dev/catalog)
+- **Personal Sales Page:** [https://my-page-gilt-iota.vercel.app/catalog](https://my-page-gilt-iota.vercel.app/catalog)
 
 ---
 
@@ -60,5 +67,11 @@ O repositório é organizado de forma modular, permitindo que você navegue dire
 │   ├── components/        # 20 componentes UI (shadcn/ui + Framer Motion)
 │   ├── catalog/           # Página de catálogo visual completa (1.669 linhas)
 │   ├── styles/            # Tokens oklch globais (light + dark)
+│   └── components.json    # Configuração shadcn
+│
+├── personal-sales-page/   # Design system da Personal Sales Page (Vite + React 19 + Tailwind CSS 4)
+│   ├── components/        # 15 componentes UI (shadcn/ui + Framer Motion)
+│   ├── catalog/           # Página de catálogo visual (page.tsx)
+│   ├── styles/            # Estilos CSS de catálogo e globais (oklch)
 │   └── components.json    # Configuração shadcn
 ```
