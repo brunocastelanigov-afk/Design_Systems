@@ -31,7 +31,17 @@ features:
     details: Padrões de código, tokens, estilos CSS e estruturas de componentes reutilizáveis organizados individualmente por projeto.
 ---
 
-## Estrutura do Swipe-File
+## 🌐 Links de Produção (Deploys)
+
+Acesse os catálogos visuais em ambiente de produção:
+
+- **SaaS Agent (Papo AI):** [https://papo-ai.vercel.app/internal/design-system](https://papo-ai.vercel.app/internal/design-system)
+- **Silver Bullet (Elevate):** [https://app.fundaris.space/de/design-system](https://app.fundaris.space/de/design-system)
+- **Dashboard (XBOARD):** [https://xdashboard.pages.dev/catalog](https://xdashboard.pages.dev/catalog)
+
+---
+
+## 📁 Estrutura do Swipe-File
 
 O repositório é organizado de forma modular, permitindo que você navegue diretamente no código-fonte de cada design system ou visualize os tokens e a arquitetura de componentes integrados aqui no portal de documentação.
 
