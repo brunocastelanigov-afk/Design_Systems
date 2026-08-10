@@ -5,19 +5,6 @@ hero:
   name: "Design Systems"
   text: "Swipe-File Pessoal"
   tagline: "Uma galeria viva de padrões de design, tokens e componentes de UI para acelerar o desenvolvimento."
-  actions:
-    - theme: brand
-      text: Explorar SaaS Agent
-      link: /saas-agent/
-    - theme: alt
-      text: Explorar Silver Bullet
-      link: /silverbullet/
-    - theme: alt
-      text: Explorar Dashboard (XBOARD)
-      link: /dashboard/
-    - theme: alt
-      text: Explorar Personal Sales Page
-      link: /personal-sales-page/
 
 features:
   - icon: 🎨
@@ -37,14 +24,83 @@ features:
     details: Padrões de código, tokens, estilos CSS e estruturas de componentes reutilizáveis organizados individualmente por projeto.
 ---
 
-## 🌐 Links de Produção (Deploys)
+<style>
+.actions-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin: 2rem auto 4rem auto;
+  max-width: 900px;
+}
+@media (min-width: 768px) {
+  .actions-container {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.action-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: var(--vp-c-bg-soft);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid var(--vp-c-border);
+}
+.action-col h3 {
+  margin: 0 0 1rem 0;
+  text-align: center;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+}
+.custom-btn {
+  display: block;
+  text-align: center;
+  border: 1px solid transparent;
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 0 20px;
+  line-height: 38px;
+  font-size: 14px;
+  text-decoration: none !important;
+  transition: all 0.25s;
+}
+.btn-brand {
+  background-color: var(--vp-button-brand-bg);
+  color: var(--vp-button-brand-text);
+  border-color: var(--vp-button-brand-border);
+}
+.btn-brand:hover {
+  background-color: var(--vp-button-brand-hover-bg);
+  border-color: var(--vp-button-brand-hover-border);
+}
+.btn-alt {
+  background-color: var(--vp-button-alt-bg);
+  color: var(--vp-button-alt-text);
+  border-color: var(--vp-button-alt-border);
+}
+.btn-alt:hover {
+  background-color: var(--vp-button-alt-hover-bg);
+  border-color: var(--vp-button-alt-hover-border);
+}
+</style>
 
-Acesse os catálogos visuais em ambiente de produção:
-
-- **SaaS Agent (Papo AI):** [https://papo-ai.vercel.app/internal/design-system](https://papo-ai.vercel.app/internal/design-system)
-- **Silver Bullet (Elevate):** [https://app.fundaris.space/de/design-system](https://app.fundaris.space/de/design-system)
-- **Dashboard (XBOARD):** [https://xdashboard.pages.dev/catalog](https://xdashboard.pages.dev/catalog)
-- **Personal Sales Page:** [https://my-page-gilt-iota.vercel.app/catalog](https://my-page-gilt-iota.vercel.app/catalog)
+<div class="actions-container">
+  <div class="action-col">
+    <h3>📚 Documentação (Local)</h3>
+    <a class="custom-btn btn-brand" href="/saas-agent/">Explorar SaaS Agent</a>
+    <a class="custom-btn btn-alt" href="/silverbullet/">Explorar Silver Bullet</a>
+    <a class="custom-btn btn-alt" href="/dashboard/">Explorar Dashboard (XBOARD)</a>
+    <a class="custom-btn btn-alt" href="/personal-sales-page/">Explorar Personal Sales Page</a>
+  </div>
+  <div class="action-col">
+    <h3>🌐 Links de Deploy (Produção)</h3>
+    <a class="custom-btn btn-alt" href="https://papo-ai.vercel.app/internal/design-system" target="_blank">SaaS Agent (Papo AI)</a>
+    <a class="custom-btn btn-alt" href="https://app.fundaris.space/de/design-system" target="_blank">Silver Bullet (Elevate)</a>
+    <a class="custom-btn btn-alt" href="https://xdashboard.pages.dev/catalog" target="_blank">Dashboard (XBOARD)</a>
+    <a class="custom-btn btn-brand" href="https://bruno-apresentacao.vercel.app/catalog" target="_blank">Personal Sales Page</a>
+  </div>
+</div>
 
 ---
 
